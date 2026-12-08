@@ -11,50 +11,113 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
+A. Base Plate Creation 
+1. Open Autodesk Fusion 360 and create a new design. 2. Change the document units to Millimeters (mm). 
+3. Select the XY plane and create a new sketch. 
 
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
 
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+![image alt](
 
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+4. Draw the outer base plate profile using the Polygon and Line tools according to the engineering drawing.
+5. Apply the dimensions of 65.29 mm × 63.41 mm using the Dimension command. 
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+![image alt](
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+6. Use the Circle tool to mark the mounting-hole positions and specify the required diameters. 
 
-## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+![image alt](
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+7. Draw the centre slot using the Slot tool and apply the required 15 mm dimension. 
+8. Finish the sketch and extrude the base plate by 4 mm. 
+
+
+![image alt](
+
+
+9. Use Extrude Cut to remove the circular holes and centre slot.
+
+![image alt](
+
+
+B. Gear Linkage Creation 
+11. Select Create → New Component and name it Gear Linkage. 11. Start a sketch on the XY plane.
+
+
+![image alt](
+
+
+12. Draw the main circular portion with a radius of 15 mm.
+
+ ![image alt](
+
+ 
+14. Draw the extended arm using the Line tool and connect it to the circular profile. 
+15. Add the centre and lower mounting holes according to the drawing. 15. Use the Circular Pattern tool to create the gear teeth around the required portion of the circular profile. 
+
+
+![image alt](
+
+
+16. Apply the required R3 and R5 rounded edges. 
+17. Finish Sketch and extrude the completed profile by 4 mm.
+
+![image alt](
+
+
+19. Check the gear linkage dimensions and save the 
+component. C. Finger Creation 
+20. Create a new component and name it Finger. 
+21. Select the XY plane and start a new sketch. 
+![image alt](
+
+
+23. Draw the inclined finger profile using the Line tool. 22. Use the Arc tool to form the rounded ends and connecting portions. 23. Apply the overall length of 149.84 mm and the other dimensions according to the drawing. 
+24. Create the required mounting holes and apply the 25 mm centre distance. 
+25. Finish Sketch and extrude the finger profile by 10 mm. 26. Use the Fillet command to apply the specified R3 radius. 
+D. Connecting Link Creation 
+27. Create another component and name it Link. 
+28. Draw the connecting rod profile using the Line and Circle tools. 29. Apply the dimensions of 55 mm length and 10 mm width. 30. Create two Ø6 mm holes with the specified 45 mm centre distance. 
+
+
+![image alt](
+
+
+31. Finish Sketch and extrude the profile by 4 mm.
+
+
+![image alt](
+
+
+32. Save the connecting link component. 
+E. Assembly of Components 
+33. Create a new assembly design and insert the base plate. 34. Position the gear linkages on the base plate using the required alignment. 
+35. Apply Revolute Joints to the gear pivot holes. 
+
+
+![image alt](
+
+
+36. Insert the connecting links and use Revolute Joints to connect them with the gear linkages. 
+37. Insert the finger components and connect them to the linkage system using the required joints. 
+38. Use the Mirror or Copy command where necessary to arrange the corresponding components. 
+39. Check the overall assembly and verify the position of each component. 
+40. Save the completed mechanical gripper assembly. 
+F. Drawing Creation 
+41. Open File → New Drawing → From Design. 
+42. Select the required drawing sheet size.
+
+
+![image alt](
+
+
+43. Insert the Front View, Top View, Side View and Isometric View. 44. Add the necessary dimensions and complete the engineering drawing. 
+45. Save the final drawing. 
+
 
 #### FINGER
 ![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
