@@ -16,64 +16,67 @@ A. Base Plate Creation
 3. Select the XY plane and create a new sketch. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074301.png)
 
 
 4. Draw the outer base plate profile using the Polygon and Line tools according to the engineering drawing.
 5. Apply the dimensions of 65.29 mm × 63.41 mm using the Dimension command. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074306.png)
 
 
 6. Use the Circle tool to mark the mounting-hole positions and specify the required diameters. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074309.png
+)
 
 
 7. Draw the centre slot using the Slot tool and apply the required 15 mm dimension. 
 8. Finish the sketch and extrude the base plate by 4 mm. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074321.png)
 
 
 9. Use Extrude Cut to remove the circular holes and centre slot.
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074325.png
+)
 
 
 B. Gear Linkage Creation 
 11. Select Create → New Component and name it Gear Linkage. 11. Start a sketch on the XY plane.
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074329.png)
 
 
 12. Draw the main circular portion with a radius of 15 mm.
 
- ![image alt](
+ ![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074333.png
+)
 
  
 14. Draw the extended arm using the Line tool and connect it to the circular profile. 
 15. Add the centre and lower mounting holes according to the drawing. 15. Use the Circular Pattern tool to create the gear teeth around the required portion of the circular profile. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074337.png)
 
 
 16. Apply the required R3 and R5 rounded edges. 
 17. Finish Sketch and extrude the completed profile by 4 mm.
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074341.png)
 
 
 19. Check the gear linkage dimensions and save the 
 component. C. Finger Creation 
 20. Create a new component and name it Finger. 
 21. Select the XY plane and start a new sketch. 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074345.png)
 
 
 23. Draw the inclined finger profile using the Line tool. 22. Use the Arc tool to form the rounded ends and connecting portions. 23. Apply the overall length of 149.84 mm and the other dimensions according to the drawing. 
@@ -84,13 +87,13 @@ D. Connecting Link Creation
 28. Draw the connecting rod profile using the Line and Circle tools. 29. Apply the dimensions of 55 mm length and 10 mm width. 30. Create two Ø6 mm holes with the specified 45 mm centre distance. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074349.png)
 
 
 31. Finish Sketch and extrude the profile by 4 mm.
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074353.png)
 
 
 32. Save the connecting link component. 
@@ -99,7 +102,7 @@ E. Assembly of Components
 35. Apply Revolute Joints to the gear pivot holes. 
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074358.png)
 
 
 36. Insert the connecting links and use Revolute Joints to connect them with the gear linkages. 
@@ -112,20 +115,20 @@ F. Drawing Creation
 42. Select the required drawing sheet size.
 
 
-![image alt](
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074403.png)
 
 
 43. Insert the Front View, Top View, Side View and Isometric View. 44. Add the necessary dimensions and complete the engineering drawing. 
 45. Save the final drawing. 
 
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
-
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
-
 ## OUTPUT:
+
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074417.png
+)
+
+
+![image alt](https://github.com/kamaliniaccess08/EX-No.6.1.-DESIGN-THE-VARIOUS-PARTS-OF-A-MECHANICAL-COMPONENT-AND-ASSEMBLE/blob/24bfbb15d474799e10004e0782c0b9c1146f8288/Screenshot%202026-12-08%20074425.png)
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
